@@ -1,0 +1,193 @@
+.cgf-math {
+  font-family: "STIX Two Math", "Cambria Math", "Times New Roman", serif;
+  color: inherit;
+  font-size: 1em;
+  line-height: inherit;
+  font-weight: 400;
+  vertical-align: baseline;
+}
+
+.cgf-inline {
+  display: inline-block;
+  white-space: normal;
+  line-height: inherit;
+  vertical-align: -0.02em;
+}
+
+.cgf-display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0.9em 0;
+  font-size: 1.1em;
+  line-height: 1.4;
+  text-align: center;
+  overflow-x: auto;
+  padding: 0.15em 0;
+}
+
+.cgf-scripted {
+  display: inline-block;
+  position: relative;
+  line-height: 1;
+}
+
+.cgf-sup,
+.cgf-sub {
+  font-size: 0.76em;
+  line-height: 1;
+  position: relative;
+}
+
+.cgf-sup {
+  top: -0.38em;
+}
+
+.cgf-sub {
+  top: 0.14em;
+}
+
+.cgf-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 1.25em;
+  margin: 0 0.08em;
+  vertical-align: middle;
+}
+
+.cgf-frac-num,
+.cgf-frac-den {
+  display: block;
+  text-align: center;
+  padding: 0 0.12em;
+  white-space: nowrap;
+}
+
+.cgf-frac-bar {
+  border-top: 1px solid currentColor;
+  margin: 0.06em 0;
+}
+
+.cgf-sqrt {
+  display: inline-flex;
+  align-items: flex-start;
+}
+
+.cgf-root-index {
+  font-size: 0.58em;
+  margin-right: -0.15em;
+  top: -0.35em;
+  position: relative;
+}
+
+.cgf-radical {
+  font-size: 1.1em;
+  line-height: 1;
+}
+
+.cgf-radicand {
+  border-top: 1px solid currentColor;
+  margin-left: 0.05em;
+  padding-left: 0.12em;
+}
+
+.cgf-op,
+.cgf-text {
+  font-style: normal;
+}
+
+.cgf-bb {
+  font-family: "Cambria Math", "STIX Two Math", "Noto Sans Math", "Times New Roman", serif;
+  font-size: 1.08em;
+  letter-spacing: 0;
+}
+
+.cgf-cal {
+  font-family: "Apple Chancery", "URW Chancery L", "Times New Roman", cursive;
+}
+
+.cgf-bold {
+  font-weight: 700;
+}
+
+.cgf-accent {
+  position: relative;
+  display: inline-block;
+  padding-top: 0.15em;
+}
+
+.cgf-accent-bar::before,
+.cgf-accent-hat::before,
+.cgf-accent-tilde::before,
+.cgf-accent-arrow::before {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  line-height: 1;
+  top: -0.5em;
+  font-size: 0.82em;
+}
+
+.cgf-accent-bar::before {
+  content: "¯";
+}
+
+.cgf-accent-hat::before {
+  content: "ˆ";
+}
+
+.cgf-accent-tilde::before {
+  content: "~";
+}
+
+.cgf-accent-arrow::before {
+  content: "→";
+}
+
+.cgf-space {
+  display: inline-block;
+}
+
+.cgf-thin {
+  width: 0.18em;
+}
+
+.cgf-mid {
+  width: 0.28em;
+}
+
+.cgf-quad {
+  width: 1em;
+}
+
+.cgf-qquad {
+  width: 2em;
+}
+
+.cgf-unknown {
+  font-style: italic;
+  opacity: 0.92;
+}
+
+#cgf-status-badge {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  background: rgba(17, 24, 39, 0.92);
+  color: #fff;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font: 12px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  transition: opacity 180ms ease, transform 180ms ease;
+  pointer-events: none;
+}
+
+#cgf-status-badge.cgf-status-hidden {
+  opacity: 0;
+  transform: translateY(8px);
+}
